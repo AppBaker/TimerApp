@@ -50,7 +50,7 @@ body {
   font-family: "Architects Daughter", cursive;
   font-size: 1rem;
   color: hsla(260, 2%, 25%, 0.7);
-  width: 70%;
+  flex-shrink;
   margin-bottom: 20px;
 }
 
@@ -61,14 +61,24 @@ button {
   text-decoration: none;
   padding-bottom: 3px;
   border-radius: 5px;
-  background-color: #ffeaa7;
+  /* background-color: #ffeaa7; */
+  /* background: #f1f5f8; */
+
+  /* border: 2px solid hsl(198, 1%, 29%); */
 }
+
 button span {
   background: #f1f5f8;
   display: block;
   padding: 0.5rem 1rem;
   border-radius: 5px;
+  background: #f1f5f8;
   border: 2px solid hsl(198, 1%, 29%);
+  
+}
+
+.inputButton {
+  width: 100%;
 }
 
 ul {
@@ -84,4 +94,26 @@ li {
 
 #root {
   width: 90%;
+}
+
+.input-button-group {
+  display: flex; /* Включаем Flexbox */
+  gap: 8px; 
+  /* Пространство между элементами (можно настроить под себя) */
+  /* padding: 12px; */
+  border-radius: 4px;
+}
+
+.flex-input {
+  flex: 1; /* Поле ввода займёт всё оставшееся пространство */
+  padding: 8px;
+  box-sizing: border-box; /* Чтобы padding не выходил за границы */
+}
+
+.content-width-button {
+  /* Ширина по умолчанию — auto, кнопка подстроится под текст */
+  /* padding: 8px 16px; */
+  /* border: none; */
+  /* border-radius: 4px; */
+  cursor: pointer;
 }
