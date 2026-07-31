@@ -71,7 +71,12 @@ button span {
   border: 2px solid hsl(198, 1%, 29%);
 }
 
+ul {
+  margin-left: 50px;
+}
+
 li {
+  width: 70%;
   text-align: left;
   position: relative;
   padding: 0.5rem;
